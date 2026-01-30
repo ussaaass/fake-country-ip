@@ -1,0 +1,33 @@
+{
+    "name": "ussaaass/fake-country-ip",
+    "description": "Generate fake IP addresses based on CRID information for testing purposes.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Ussaaass\\FakeCountryIp\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Ussaaass\\FakeCountryIp\\Tests\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ussaaass",
+            "email": "jhonkgdtjvkhg74jggjjkjh@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "halaxa/json-machine": "^1.2",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0 || ^11.0"
+    },
+    "bin": [
+        "scripts/zone2json.php"
+    ]
+}
